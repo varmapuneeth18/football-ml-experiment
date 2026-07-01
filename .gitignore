@@ -1,0 +1,7 @@
+data/
+*.pkl
+results.json
+__pycache__/
+.env
+kaggle.json
+*.zip
